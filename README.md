@@ -1,2 +1,16 @@
-# Emotion_detection
-This project implements an LSTM-based deep learning model for emotion classification using facial expression images. The system takes grayscale images as input, processes them through a custom data pipeline, and predicts the emotional state of the person in the image. It is designed for simplicity, clarity, and ease of experimentation.
+# Emotion Detection Project (FER2013 + CNN)
+
+## Steps
+1. Place your Kaggle FER2013 folders inside **data/** like:
+   data/
+     train/
+     test/
+
+2. Install dependencies:
+   pip install -r requirements.txt
+
+3. Train model:
+   python train.py
+
+4. Run real‑time detector:
+   python realtime.py
